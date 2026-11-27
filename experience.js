@@ -42,7 +42,7 @@ const experiences = [
     },
 
     {
-        name: "BAGAN BY E-BIKE",
+        name: "Bagan By E-Bike",
         page: "experiences/bagan-ebike.html",
         meta: "E-bike · Bagan",
         region: "Bagan",
@@ -52,7 +52,7 @@ const experiences = [
     },
 
     {
-        name: "CYCLING JOURNEYS",
+        name: "Cycling  Journeys",
         page: "experiences/cycling-journeys.html",
         meta: "Cycling · Across Myanmar",
         region: "Across Myanmar",
@@ -62,7 +62,7 @@ const experiences = [
     },
 
     {
-        name: "CROW'S BEAK CAVE TREK",
+        name: "Crow's Beak Cave Trek",
         page: "experiences/crows-beak-trek.html",
         meta: "Trekking · Nature · Kyaikhtiyo",
         region: "Kyaikhtiyo",
@@ -114,9 +114,7 @@ const experiences = [
 ];
 
 
-/* ============================================
-   2. GET HTML ELEMENTS
-============================================ */
+/*  GET HTML ELEMENTS */
 
 const grid = document.getElementById("experienceGrid");
 const search = document.getElementById("searchInput");
