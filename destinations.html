@@ -1,0 +1,322 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Explore destinations and travel experiences across Myanmar with Yangonpedia Travel."
+    >
+
+    <title>Destinations | Yangonpedia Travel</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link
+        rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin
+    >
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="shared-home-chrome.css">
+</head>
+
+<body>
+
+    <div class="site">
+
+    <!-- Header / Nav-->
+
+    <header class="container topbar">
+
+        <a class="brand" href="yangonpedia-travel-homepage.html">
+            YANGON<span>PEDIA</span>
+        </a>
+
+        <nav class="nav" id="mainNav">
+            <a href="yangonpedia-travel-homepage.html">Home</a>
+            <a href="destinations.html" class="active">Destinations</a>
+            <a href="experience.html">Experience</a>
+            <a href="journey.html">Journey</a>
+            <a href="travel-information.html">Travel Information</a>
+            <a href="tours.html">Tours</a>
+            <a href="yangonpedia-travel-homepage.html#story">About</a>
+            <a href="yangonpedia-travel-homepage.html#contact">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+
+            <button
+                class="search"
+                aria-label="Search"
+                onclick="document.getElementById('discover').scrollIntoView({behavior:'smooth'})"
+            >
+                ⌕
+            </button>
+
+            <a class="pill" href="https://travel.yangonpedia.com/">
+                Explore Trips
+            </a>
+
+            <button class="menu" id="menuBtn" aria-label="Open navigation">
+                ☰
+            </button>
+
+        </div>
+    </header>
+
+    <main>
+
+
+        <!-- Intro -->
+        
+
+        <section class="intro-row" id="discover">
+        
+            <div>
+                <p class="eyebrow">
+                    GO BEYOND THE USUAL
+                </p>
+
+                <h2>
+                    Places with a story<br>
+                    <em>to tell.</em>
+                </h2>
+            </div>
+
+            <p class="intro-text">
+                Take the scenic route. Meet local communities.
+                Find a slower rhythm. Start exploring Myanmar,
+                one destination at a time.
+            </p>
+
+        </section>
+
+
+        <!-- Destination Filters Section -->
+
+        <section class="filters-wrap">
+
+            <div class="filter-top">
+
+                <div>
+                    <span class="eyebrow">
+                        THE COLLECTION
+                    </span>
+
+                    <h2>
+                        Explore destinations
+                    </h2>
+                </div>
+
+                <span class="result-count" id="resultCount"></span>
+
+            </div>
+
+
+            <!-- Search and Filter Controls -->
+
+            <div class="filter-controls">
+
+                <label class="search-box">
+                    <span>⌕</span>
+
+                    <input
+                        id="searchInput"
+                        type="search"
+                        placeholder="Search a destination..."
+                        aria-label="Search destinations"
+                    >
+                </label>
+
+
+                <div class="filter-pills" id="filterPills">
+
+                    <button class="filter-pill active" data-filter="All">
+                        All places
+                    </button>
+
+                    <button
+                        class="filter-pill"
+                        data-filter="Culture & History"
+                    >
+                        Culture & history
+                    </button>
+
+                    <button
+                        class="filter-pill"
+                        data-filter="Beach Escape"
+                    >
+                        Coast
+                    </button>
+
+                    <button
+                        class="filter-pill"
+                        data-filter="Highland Retreat"
+                    >
+                        Highlands
+                    </button>
+
+                    <button class="filter-pill" data-filter="Experience">
+                        Experiences
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Destination Cards -->
+
+            <div class="destination-grid" id="destinationGrid"></div>
+
+
+            <!-- Empty Search Result -->
+
+            <div class="empty-state" id="emptyState" hidden>
+                No destinations match your search. Try another keyword.
+            </div>
+
+        </section>
+
+
+        <!-- Closing Banner -->
+
+        <section class="closing-banner">
+
+            <div>
+
+                <p class="eyebrow light">
+                    YOUR NEXT STORY STARTS HERE
+                </p>
+
+                <h2>
+                    Travel a little deeper.
+                </h2>
+
+                <p>
+                    Discover the places, people and moments that stay with you.
+                </p>
+
+            </div>
+
+            <a
+                class="gold-button"
+                href="yangonpedia-travel-homepage.html#discover"
+            >
+                Explore the collection <span>↗</span>
+            </a>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+
+    <footer class="footer" id="contact">
+
+        <div class="container">
+
+            <div class="footer-top">
+
+                <!-- Footer Brand -->
+
+                <div class="footer-brand">
+
+                    <a class="brand" href="#home">
+                        <span>YANGONPEDIA</span>
+                    </a>
+
+                    <p>
+                        Travel, told differently. Discover Myanmar through
+                        meaningful journeys, local stories and places worth
+                        slowing down for.
+                    </p>
+
+                </div>
+
+
+                <!-- Footer Explore Links -->
+
+                <div>
+
+                    <h4>Explore</h4>
+
+                    <div class="footer-links">
+                        <a href="yangonpedia-travel-homepage.html#discover">
+                            Discover experiences
+                        </a>
+
+                        <a href="#journeys">
+                            Cycling journeys
+                        </a>
+
+                        <a href="#destinations">
+                            Destinations
+                        </a>
+
+                        <a href="yangonpedia-travel-homepage.html#story">
+                            Our approach
+                        </a>
+                    </div>
+
+                </div>
+
+
+                <!-- Footer Website Links -->
+
+                <div>
+
+                    <h4>Yangonpedia Travel</h4>
+
+                    <div class="footer-links">
+                        <a href="https://travel.yangonpedia.com/">
+                            Visit the website ↗
+                        </a>
+
+                        <a href="https://travel.yangonpedia.com/">
+                            Get in touch ↗
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Copyright -->
+
+            <div class="copyright">
+
+                <span>
+                    © 2026 Yangonpedia Travel. All rights reserved.
+                </span>
+
+                <span>
+                    TRAVEL, TOLD DIFFERENTLY.
+                </span>
+
+            </div>
+
+        </div>
+        </div>
+
+    </footer>
+
+
+    <!-- JavaScript-->
+
+    <script src="destinations.js"></script>
+    <script src="app.js"></script>
+
+</body>
+</html>

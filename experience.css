@@ -1,0 +1,165 @@
+
+/*  EXPERIENCE INTRO / BANNER SECTION*/
+
+.experience-intro {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(255, 250, 244, 0.78) 0%,
+            rgba(255, 248, 240, 0.55) 43%,
+            rgba(255, 248, 240, 0.12) 100%
+        ),
+        url("picture/experience-banner.jpg") center 48% / cover no-repeat;
+
+    min-height: 330px;
+    color: #182b49;
+}
+
+/* Main heading */
+.experience-intro h2 {
+    color: #182b49;
+}
+
+/* Small eyebrow heading */
+.experience-intro .eyebrow {
+    color: #a9822f;
+}
+
+/* Introductory paragraph */
+.experience-intro .intro-text {
+    color: #182b49;
+    text-shadow: 0 1px 8px rgba(255, 255, 255, 0.28);
+    max-width: 470px;
+}
+
+/* Highlighted heading text */
+.experience-intro h2 em {
+    color: #b3913d;
+}
+
+
+/*  EXPERIENCE CALL-TO-ACTION SECTION*/
+
+.experience-cta {
+    padding: 62px 11%;
+
+    background:
+        linear-gradient(
+            105deg,
+            rgba(14, 31, 52, 0.91),
+            rgba(14, 31, 52, 0.72)
+        ),
+        url("picture/p5.jpg") center 52% / cover no-repeat;
+
+    color: #fff;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+/* CTA heading */
+.experience-cta h2 {
+    font-size: clamp(30px, 4vw, 43px);
+    margin: 0 0 12px;
+    max-width: 620px;
+}
+
+/* CTA description */
+.experience-cta p:not(.eyebrow) {
+    font-size: 13px;
+    color: #d8e0e9;
+    margin: 0;
+    line-height: 1.8;
+}
+
+
+/* ========================================
+   EXPERIENCE CARDS
+======================================== */
+
+/* Keep card descriptions at a consistent height */
+.experience-card .card-content p {
+    min-height: 78px;
+}
+
+/* Card category text spacing */
+.experience-card .card-type {
+    letter-spacing: 0.8px;
+}
+
+
+/* ========================================
+   EXPERIENCE IMAGE PLACEHOLDER
+======================================== */
+
+/* Displayed when an experience has no image */
+.experience-no-image {
+    width: 100%;
+    height: 100%;
+
+    display: grid;
+    place-items: center;
+
+    background: linear-gradient(
+        135deg,
+        #e9e3d8,
+        #c9d1cf
+    );
+
+    color: #182b49;
+    font-family: Georgia, serif;
+    font-size: 48px;
+    letter-spacing: 2px;
+}
+
+/* Highlight part of placeholder text */
+.experience-no-image span span {
+    color: #a4873f;
+}
+
+
+/* ========================================
+   ACTIVE NAVIGATION LINK
+======================================== */
+
+/* Highlight the current page in the navigation */
+.nav a.active {
+    position: relative;
+    border-bottom: 2px solid #c49a45 !important;
+    padding-bottom: 8px;
+    color: #c49a45 !important;
+}
+
+
+/* ========================================
+   MOBILE RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 760px) {
+
+    /* Mobile experience introduction */
+    .experience-intro {
+        padding: 65px 7%;
+        min-height: 370px;
+        display: block;
+    }
+
+    /* Add spacing above intro paragraph */
+    .experience-intro .intro-text {
+        margin-top: 24px;
+    }
+
+    /* Mobile CTA layout */
+    .experience-cta {
+        padding: 48px 7%;
+        display: block;
+    }
+
+    /* CTA button spacing */
+    .experience-cta .gold-button {
+        margin-top: 25px;
+    }
+
+}

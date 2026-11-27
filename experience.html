@@ -1,0 +1,401 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <!-- Character encoding and responsive layout -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- SEO: Website description for search engines -->
+    <meta name="description"
+        content="Discover meaningful travel experiences across Myanmar with Yangonpedia Travel.">
+
+    <!-- Browser tab title -->
+    <title>Experiences | Yangonpedia Travel</title>
+
+    <!-- Connect to Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Import website fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Main website stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Shared header and footer styles -->
+    <link rel="stylesheet" href="shared-home-chrome.css">
+
+    <!-- Experience page specific styles -->
+    <link rel="stylesheet" href="experience.css">
+
+</head>
+
+<body>
+
+    <!-- Main website wrapper -->
+    <div class="site">
+
+       
+        <!-- HEADER: Logo, navigation and buttons -->
+        
+        <header class="container topbar">
+
+            <!-- Website logo -->
+            <a class="brand" href="yangonpedia-travel-homepage.html">
+                YANGON
+                <span>PEDIA</span>
+            </a>
+
+            <!-- Main navigation menu -->
+            <nav class="nav" id="mainNav">
+
+                <a href="yangonpedia-travel-homepage.html">Home</a>
+
+                <a href="destinations.html">Destinations</a>
+
+                <!-- Active page -->
+                <a class="active" href="experience.html">Experience</a>
+
+                <a href="journey.html">Journey</a>
+
+                <a href="travel-information.html">
+                    Travel Information
+                </a>
+
+                <a href="tours.html">Tours</a>
+
+                <a href="yangonpedia-travel-homepage.html#story">
+                    About
+                </a>
+
+                <a href="yangonpedia-travel-homepage.html#contact">
+                    Contact
+                </a>
+
+            </nav>
+
+            <!-- Header action buttons -->
+            <div class="nav-actions">
+
+                <!-- Scroll to experience discovery section -->
+                <button class="search"
+                    aria-label="Search"
+                    onclick="document.getElementById('discover').scrollIntoView({behavior:'smooth'})">
+                    ⌕
+                </button>
+
+                <!-- External travel website link -->
+                <a class="pill" href="https://travel.yangonpedia.com/">
+                    Explore Trips
+                </a>
+
+                <!-- Mobile navigation button -->
+                <button class="menu"
+                    id="menuBtn"
+                    aria-label="Open navigation">
+                    ☰
+                </button>
+
+            </div>
+
+        </header>
+
+
+       
+        <!-- MAIN CONTENT -->
+
+
+        <main>
+
+            
+            <!-- SECTION 1: INTRODUCTION / HERO -->
+            
+
+            <section class="intro-row experience-intro" id="discover">
+
+                <!-- Main heading -->
+                <div>
+
+                    <p class="eyebrow">
+                        TRAVEL BEYOND THE ORDINARY
+                    </p>
+
+                    <h2>
+                        Moments that make
+                        <br>
+                        <em>the journey.</em>
+                    </h2>
+
+                </div>
+
+                <!-- Introduction description -->
+                <p class="intro-text">
+                    From cycling quiet country roads to sharing food
+                    with local families, discover Myanmar through
+                    experiences that bring you closer to its landscapes,
+                    people and everyday life.
+                </p>
+
+            </section>
+
+            <!-- SECTION 2: EXPERIENCE FILTERS -->
+          
+
+            <section class="filters-wrap">
+
+                <!-- Section heading and result counter -->
+                <div class="filter-top">
+
+                    <div>
+
+                        <span class="eyebrow">
+                            THE EXPERIENCE COLLECTION
+                        </span>
+
+                        <h2>
+                            Find your kind of adventure
+                        </h2>
+
+                    </div>
+
+                    <!-- JavaScript displays the number of results here -->
+                    <span class="result-count" id="resultCount"></span>
+
+                </div>
+
+
+                <!-- Search bar and category filters -->
+                <div class="filter-controls">
+
+                    <!-- Experience search input -->
+                    <label class="search-box">
+
+                        <span>⌕</span>
+
+                        <input
+                            id="searchInput"
+                            type="search"
+                            placeholder="Search an experience..."
+                            aria-label="Search experiences">
+
+                    </label>
+
+
+                    <!-- Experience category filter buttons -->
+                    <div class="filter-pills" id="filterPills">
+
+                        <!-- Display all experiences -->
+                        <button class="filter-pill active"
+                            data-filter="All">
+                            All experiences
+                        </button>
+
+                        <!-- Cycling category -->
+                        <button class="filter-pill"
+                            data-filter="Cycling">
+                            Cycling
+                        </button>
+
+                        <!-- Trekking category -->
+                        <button class="filter-pill"
+                            data-filter="Trekking">
+                            Trekking
+                        </button>
+
+                        <!-- Culture and food category -->
+                        <button class="filter-pill"
+                            data-filter="Culture">
+                            Culture & food
+                        </button>
+
+                        <!-- River journey category -->
+                        <button class="filter-pill"
+                            data-filter="River">
+                            River journeys
+                        </button>
+
+                        <!-- Local life category -->
+                        <button class="filter-pill"
+                            data-filter="Local life">
+                            Local life
+                        </button>
+
+                        <!-- Discover category -->
+                        <button class="filter-pill"
+                            data-filter="Discover">
+                            Discover
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                
+                <!-- EXPERIENCE CARDS -->
+                
+
+                <!-- JavaScript dynamically inserts experience cards -->
+                <div class="destination-grid" id="experienceGrid">
+                </div>
+
+
+                <!-- Message displayed when no results are found -->
+                <div class="empty-state" id="emptyState" hidden>
+
+                    No experiences match your search.
+                    Try another keyword.
+
+                </div>
+
+            </section>
+
+
+            
+            <!-- SECTION 3: CALL TO ACTION -->
+            
+            <section class="experience-cta">
+
+                <div>
+
+                    <p class="eyebrow light">
+                        YOUR NEXT STORY STARTS HERE
+                    </p>
+
+                    <h2>
+                        Choose a different way to see Myanmar.
+                    </h2>
+
+                    <p>
+                        Slow down, follow your curiosity and make room
+                        for the moments in between.
+                    </p>
+
+                </div>
+
+                <!-- Link to explore more experiences -->
+                <a class="gold-button"
+                    href="https://travel.yangonpedia.com/expen">
+
+                    Explore all experiences
+                    <span>↗</span>
+
+                </a>
+
+            </section>
+
+        </main>
+
+
+        
+        <!-- FOOTER: Website information and links -->
+        
+
+        <footer class="footer" id="contact">
+
+            <div class="container">
+
+                <!-- Footer top content -->
+                <div class="footer-top">
+
+                    <!-- Footer brand and description -->
+                    <div class="footer-brand">
+
+                        <a class="brand"
+                            href="yangonpedia-travel-homepage.html">
+
+                            <span>YANGONPEDIA</span>
+
+                        </a>
+
+                        <p>
+                            Travel, told differently. Discover Myanmar
+                            through meaningful journeys, local stories
+                            and places worth slowing down for.
+                        </p>
+
+                    </div>
+
+
+                    <!-- Footer navigation links -->
+                    <div>
+
+                        <h4>Explore</h4>
+
+                        <div class="footer-links">
+
+                            <a href="destinations.html">
+                                Destinations
+                            </a>
+
+                            <a href="experience.html">
+                                Experiences
+                            </a>
+
+                            <a href="journey.html">
+                                Cycling journeys
+                            </a>
+
+                            <a href="yangonpedia-travel-homepage.html#story">
+                                Our approach
+                            </a>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- External website links -->
+                    <div>
+
+                        <h4>Yangonpedia Travel</h4>
+
+                        <div class="footer-links">
+
+                            <a href="https://travel.yangonpedia.com/">
+                                Visit the website ↗
+                            </a>
+
+                            <a href="https://travel.yangonpedia.com/expen">
+                                More experiences ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Footer copyright information -->
+                <div class="copyright">
+
+                    <span>
+                        © 2026 Yangonpedia Travel. All rights reserved.
+                    </span>
+
+                    <span>
+                        TRAVEL, TOLD DIFFERENTLY.
+                    </span>
+
+                </div>
+
+            </div>
+
+        </footer>
+
+    </div>
+
+
+   
+    <!-- JAVASCRIPT -->
+   
+
+    <!-- Controls experience cards, searching and filtering -->
+    <script src="experience.js"></script>
+
+</body>
+</html>
